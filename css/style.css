@@ -548,3 +548,7 @@ td strong { font-weight: 600; }
 
 /* Phone numbers always read left to right, also in RTL layout */
 a[href^="tel:"] { unicode-bidi: isolate; direction: ltr; }
+
+/* LTR and theme buttons: always the same size and the same shape as each other */
+[data-dir-toggle], [data-theme-toggle] { flex: none !important; box-sizing: border-box; aspect-ratio: 1 / 1 !important; width: auto !important; min-width: 0 !important; padding-inline: 0 !important; display: inline-flex; align-items: center; justify-content: center; gap: 0; }
+[data-dir-toggle] { letter-spacing: 0; }
